@@ -7,11 +7,11 @@ Forsiden viser oversigten over hvor mange lærlinge der er checket ind på en gi
 <br>
 Man kan vælge andre grupper, der er i samme afdeling, og/eller vælge en anden dato, for at se checkin for det valgte.<br>
 Farverne kan ses i afsnit XXXX.<br>
-### Lærlinge
+### Lærlinge<br>
 Siden viser en liste over gruppens lærlinge, med navn, tlf, email, sidste indcheckning og antal af lærlinge i gruppen. Der vises dog kun lærlinge der har været checket ind inden for de seneste 30 dage. De resterende kan ses på en tabel nedenunder, der som standard er skjult, men kan vises ved at trykke på en knap.<br>
 Ud for hver lærlinge er der en rediger og slet knap, hvor man kan redigere i oplysningerne for lærlingen (på nær CPR-nummer) eller slette lærlingen fra systemet.<br>
 Det er også muligt at oprette nye lærlinge, ved at trykke på opret under sidens titel.<br>
 Hvis man klikker på lærlingens fornavn, kan man se en oversigt over de seneste 30 dages mødetider.<br>
-### Gruppe/afdeling
+### Gruppe/afdeling<br>
 Siden viser ren oversigt over de grupper og afdelinger, som brugeren er den del af. Instruktører kan kun se de grupper der er i egen afdeling. Afdelingsledere kan se alle de afdelinger de er ledere for. Admin kan se alle afdelinger.<br>
 Under hver afdeling, er der en liste over hver gruppe, hvor der er skrevet dagens fremmøde op, med ”til stede”, forsinket og ikke mødt. Ved at klikke på gruppens navn, kommer man ind til gruppens checkin side og kan se de specifikke lærlinge der er mødt/ikke mødt.
