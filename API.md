@@ -8,9 +8,9 @@ Login modtager et UserLogin (XXXX), der indeholder et brugernavn og et password.
 Generelt for alle controllere er at når de modtager en forespørgsel, sendes den den videre til servicelaget, med evt. data der er modtaget med den oprindelige forespørgsel. <br>
 De fleste af controllerne kræver authentication for at man kan få lov at få et svar. Enkelte som oprettelse af lærlinge, få liste af grupper og få liste af afdelinger kræver ikke noget, da de skal bruges til at oprette fra Windows-appen. Ligeledes kræves det ikke til login, for det ville ikke virke. Authetication er lavet med jwt-bearer tokens.
 Controlleren har kun adgang til en component i servicelaget, som er navngivet efter samme område som controlleren; GroupController->GroupService, StudentController->StudentService, osv.
-###Servicelaget
+### Servicelaget
 Servicelaget er ansvarligt for at modtage et request fra controlleren, skrive det om og sende det til repositoriet, modtaget svar fra repostioriet, skrive svaret om og sende det videre til controlleren. Servicelaget gør hyppigt brug af mapping-metoder, der omskriver fra request til entitet og fra entitet til response. Det er også i servicelaget der bliver samlet data fra flere repositories, som skal bruges til et enkelt svar, eks. Login, som først kontrollerer om brugeren findes ved hjælp af user- og passwordrepository, derefter bruger det grouprepository til at finde informationer der skal bruges efter login.<br>
-###Repositorylaget
+### Repositorylaget
 Repositorylaget er ansvarlig for at kommunikere med databasen, men er opdelt i forhold til de enkelte tabeller i databasen. De fleste repositories har en opbygning så de kan håndtere CRUD (Create, Read, Update, Delete). Der er for det meste mere end én read-metode, fordi der skal hentes specifikke data, men stadig i en stor mængde, f.eks. ligger instruktører og lærlinge i samme tabel, men instruktører kan hentes uden at man får lærlinge med i database-svaret. <br>
 Create-metoderne modtager et objekt, der skal lægges ned i tabellen. Hvis oprettelsen er en succes, bliver en kopi af entiteten returneret.
 Read-metoderne der returnerer lister, modtager ikke nogen parametre, modsat de Read-metoder der returnerer et enkelt objekt, modtager som regel et id, som identificerer det enkelte objekt.<br>
