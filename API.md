@@ -1,6 +1,6 @@
 API’et ligger som kernen i projektet. Det håndterer forbindelsen mellem de to frontend (Check-in og WEB) og databasen. Internt er API’et bygget op af tre grundsten; Controller, service og repository. <br>
 
-### Controllerlaget
+<ins> ### Controllerlaget </ins>
 Controlleren er ansvarlig for at modtage forespørgsler og sende svar tilbage, både i form af data og fejlmeddelelser. De fleste controllere har en opbygning så de kan håndtere CRUD (Create, Read, Update, Delete) og benytter sig at http principperne Post, Put, Get og Delete. Der er findes to Get-requests, en hvor der modtages et id med forespørgslen for at finde en specifik entitet og én hvor der ikke sendes noget med, hvor der returneres en liste med alle entiteter indenfor området. <br>
 
 Undtagelserne for dette er CheckIn-, InstruktorView- og LoginControllerne. Disse har unikke opsætninger, som er tilpasset til mere specifikke use-cases. <br>
