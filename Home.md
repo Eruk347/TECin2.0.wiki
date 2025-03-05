@@ -2,6 +2,6 @@
 
 Programmet er inddelt i 3 dele;
 
-API'et
-Hjemmesiden
-Lærlinge app'en
+* API'et
+* Hjemmesiden
+* Lærlinge app'en
