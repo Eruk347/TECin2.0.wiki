@@ -16,10 +16,10 @@ De fleste af controllerne kræver authentication for at man kan få lov at få e
 
 Controlleren har kun adgang til en component i servicelaget, som er navngivet efter samme område som controlleren; GroupController->GroupService, StudentController->StudentService, osv.
 
-### Servicelaget
+### <ins>Servicelaget</ins>
 Servicelaget er ansvarligt for at modtage et request fra controlleren, skrive det om og sende det til repositoriet, modtaget svar fra repostioriet, skrive svaret om og sende det videre til controlleren. Servicelaget gør hyppigt brug af mapping-metoder, der omskriver fra request til entitet og fra entitet til response. Det er også i servicelaget der bliver samlet data fra flere repositories, som skal bruges til et enkelt svar, eks. Login, som først kontrollerer om brugeren findes ved hjælp af user- og passwordrepository, derefter bruger det grouprepository til at finde informationer der skal bruges efter login.<br>
 
-### Repositorylaget
+### <ins>Repositorylaget</ins>
 Repositorylaget er ansvarlig for at kommunikere med databasen, men er opdelt i forhold til de enkelte tabeller i databasen. De fleste repositories har en opbygning så de kan håndtere CRUD (Create, Read, Update, Delete). Der er for det meste mere end én read-metode, fordi der skal hentes specifikke data, men stadig i en stor mængde, f.eks. ligger instruktører og lærlinge i samme tabel, men instruktører kan hentes uden at man får lærlinge med i database-svaret. <br>
 
 Create-metoderne modtager et objekt, der skal lægges ned i tabellen. Hvis oprettelsen er en succes, bliver en kopi af entiteten returneret.<br>
@@ -30,7 +30,7 @@ Update-metoderne modtager et objekt og et id-nummer, hvor id-nummeret bruges til
 
 Delete-metoderne modtager et id-nummer der identificerer hvilket objekt der skal slettes. Hvis sletningen er en succes, bliver en kopi af den slettede entitet returneret.<br>
 
-# Request/Respond filosofi
+# <ins>Request/Respond filosofi</ins>
 Som basis for programmet bliver der brugt en del entiteter; brugere, grupper, afdelinger, osv. Det kunne være meget passende at sende disse entiteter mellem API’et og WEB-appen, men pga. forskellige relationer og krav til entiteterne kan dette ikke lade sig gøre.<br>
 
 En gruppe skal eks have et id-nummer for at kunne eksistere, men da id-nummeret bliver oprettet af databasen, kan man ikke oprette en gruppe entitet i WEB-appen og sende den til oprettelse gennem API’et.<br>
