@@ -24,8 +24,6 @@ De 5 roller er:
 3. Koordinator: Kan oprette nye instruktører i sin afdeling
 4. Instruktør: Kan oprette lærlinge og se checkin status.
 5. Lærling (Student): Kan oprette sig som lærling og checke ind/ud.<br>
-<br>
-Hvis der skal udvides til andre skoler, skal der nok indføres en ”skoleadmin” rolle, så hver skole kan have en admin, der ikke kan se andre skoler.
-<br>
+Hvis der skal udvides til andre skoler, skal der nok indføres en ”skoleadmin” rolle, så hver skole kan have en admin, der ikke kan se andre skoler.<br>
 # Opdatering af programmet
 Fra Visual Studio vælges ”Build->Deploy”. !!!!!VIGTIGT – der skal vælges IP-adressen til den korrekte server inden der bliver deployet. Det gøres under ”/Services/Global.cs”. Det drejer sig om ”public const string URL” som skal ændres, og det kan ses på kommentarerne i koden, hvilken adresse der hører til de forskellige deploys. Dette vil blive lavet om, i fremtiden, så programmet ved det ud fra computernavn!
