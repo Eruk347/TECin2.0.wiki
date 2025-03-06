@@ -3,8 +3,7 @@ På login siden indskrives brugernavn og password. Passwordet bliver krypteret i
 ### Checket ind/Forside 
 Forsiden viser oversigten over hvor mange lærlinge der er checket ind på en given dag. Siden vælger som standard dags dato og bruger GroupId gemt i session/global, til at henter checkin information for dagen. Listen bliver udfyldt alt efter om brugerens indstillinger er sat til at se alle lærlinge i gruppen eller kun dem som er mødt op. Der er en væsentlig forskel på farverne alt efter hvilken visning der er valgt:
 * Alle lærlinge vises: Forsinkede lærlinge vises med sennepsgul, ikke-fremmødte vises med koralrød
-* Kun fremmødte: Forsinkede lærlinge vises med koralrød
-<br>
+* Kun fremmødte: Forsinkede lærlinge vises med koralrød<br>
 Man kan vælge andre grupper, der er i samme afdeling, og/eller vælge en anden dato, for at se checkin for det valgte.<br>
 Farverne kan ses i afsnit XXXX.<br>
 
