@@ -23,7 +23,8 @@ De 5 roller er:
 2. Afdelingsleder (Departmenthead): Kan oprette grupper under sin(e) afdeling(er)
 3. Koordinator: Kan oprette nye instruktører i sin afdeling
 4. Instruktør: Kan oprette lærlinge og se checkin status.
-5. Lærling (Student): Kan oprette sig som lærling og checke ind/ud.<br>
+5. Lærling (Student): Kan oprette sig som lærling og checke ind/ud.
+<br>
 Hvis der skal udvides til andre skoler, skal der nok indføres en ”skoleadmin” rolle, så hver skole kan have en admin, der ikke kan se andre skoler.
 <br>
 # Opdatering af programmet
