@@ -15,4 +15,14 @@ Det er også muligt at oprette nye lærlinge, ved at trykke på opret under side
 Hvis man klikker på lærlingens fornavn, kan man se en oversigt over de seneste 30 dages mødetider.<br>
 ### Gruppe/afdeling<br>
 Siden viser ren oversigt over de grupper og afdelinger, som brugeren er den del af. Instruktører kan kun se de grupper der er i egen afdeling. Afdelingsledere kan se alle de afdelinger de er ledere for. Admin kan se alle afdelinger.<br>
-Under hver afdeling, er der en liste over hver gruppe, hvor der er skrevet dagens fremmøde op, med ”til stede”, forsinket og ikke mødt. Ved at klikke på gruppens navn, kommer man ind til gruppens checkin side og kan se de specifikke lærlinge der er mødt/ikke mødt.
+Under hver afdeling, er der en liste over hver gruppe, hvor der er skrevet dagens fremmøde op, med ”til stede”, forsinket og ikke mødt. Ved at klikke på gruppens navn, kommer man ind til gruppens checkin side og kan se de specifikke lærlinge der er mødt/ikke mødt.<br>
+
+# Roller
+Der er lavet 5 roller, som brugere af systemet kan have. Hver bruger kan kun have 1 rolle. Rollerne kan udføre samme handling som rollen under dem, på check ind/ud, det er kun lærlinge der kan det. 
+De 5 roller er:
+1. Admin: Kan oprette afdelinger og tildele rollen som admin eller afdelingsleder.
+2. Afdelingsleder (Departmenthead): Kan oprette grupper under sin(e) afdeling(er)
+3. Koordinator: Kan oprette nye instruktører i sin afdeling
+4. Instruktør: Kan oprette lærlinge og se checkin status.
+5. Lærling (Student): Kan oprette sig som lærling og checke ind/ud.
+Hvis der skal udvides til andre skoler, skal der nok indføres en ”skoleadmin” rolle, så hver skole kan have en admin, der ikke kan se andre skoler.
