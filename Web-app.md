@@ -28,3 +28,4 @@ De 5 roller er:
 Hvis der skal udvides til andre skoler, skal der nok indføres en ”skoleadmin” rolle, så hver skole kan have en admin, der ikke kan se andre skoler.<br>
 # Opdatering af programmet
 Fra Visual Studio vælges ”Build->Deploy”. !!!!!VIGTIGT – der skal vælges IP-adressen til den korrekte server inden der bliver deployet. Det gøres under ”/Services/Global.cs”. Det drejer sig om ”public const string URL” som skal ændres, og det kan ses på kommentarerne i koden, hvilken adresse der hører til de forskellige deploys. Dette vil blive lavet om, i fremtiden, så programmet ved det ud fra computernavn!
+Serverne opdateres ved at stoppe de to web-services for henholdsvis API og WEB. Mapperne API og WEB, som ligger på e-drevet, bliver lagt ind i en ny mappe under Backup, med dato for opdateringen. Derefter overføres filerne fra deploy mappen, som er specificeret i Visual Studio.
