@@ -4,9 +4,9 @@ På login siden indskrives brugernavn og password. Passwordet bliver krypteret i
 Forsiden viser oversigten over hvor mange lærlinge der er checket ind på en given dag. Siden vælger som standard dags dato og bruger GroupId gemt i session/global, til at henter checkin information for dagen. Listen bliver udfyldt alt efter om brugerens indstillinger er sat til at se alle lærlinge i gruppen eller kun dem som er mødt op. Der er en væsentlig forskel på farverne alt efter hvilken visning der er valgt:
 * Alle lærlinge vises: Forsinkede lærlinge vises med sennepsgul, ikke-fremmødte vises med koralrød
 * Kun fremmødte: Forsinkede lærlinge vises med koralrød
-<br>
 Man kan vælge andre grupper, der er i samme afdeling, og/eller vælge en anden dato, for at se checkin for det valgte.<br>
 Farverne kan ses i afsnit XXXX.<br>
+
 ### Lærlinge
 Siden viser en liste over gruppens lærlinge, med navn, tlf, email, sidste indcheckning og antal af lærlinge i gruppen. Der vises dog kun lærlinge der har været checket ind inden for de seneste 30 dage. De resterende kan ses på en tabel nedenunder, der som standard er skjult, men kan vises ved at trykke på en knap.<br>
 Ud for hver lærlinge er der en rediger og slet knap, hvor man kan redigere i oplysningerne for lærlingen (på nær CPR-nummer) eller slette lærlingen fra systemet.<br>
